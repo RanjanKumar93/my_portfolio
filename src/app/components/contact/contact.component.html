@@ -1,0 +1,84 @@
+<section id="contact" class="contact section">
+  <div class="container">
+    <p class="section__eyebrow">
+      <i class="fa-solid fa-paper-plane"></i>
+      Get in Touch
+    </p>
+    <h2 class="section__title">Have a project, role, or idea? Let's talk.</h2>
+
+    <div class="contact__grid">
+      <form class="contact-form glass-panel" [formGroup]="contactForm" (ngSubmit)="onSubmit()" novalidate>
+        <label>
+          <span>Name</span>
+          <input
+            type="text"
+            formControlName="name"
+            placeholder="Your name"
+            autocomplete="name"
+            [class.is-invalid]="isInvalid('name')"
+          >
+          @if (isInvalid('name')) {
+            <small>Name is required.</small>
+          }
+        </label>
+
+        <label>
+          <span>Email</span>
+          <input
+            type="email"
+            formControlName="email"
+            placeholder="you@example.com"
+            autocomplete="email"
+            [class.is-invalid]="isInvalid('email')"
+          >
+          @if (isInvalid('email')) {
+            <small>Enter a valid email address.</small>
+          }
+        </label>
+
+        <label>
+          <span>Message</span>
+          <textarea
+            rows="6"
+            formControlName="message"
+            placeholder="Tell me what you want to build..."
+            [class.is-invalid]="isInvalid('message')"
+          ></textarea>
+          @if (isInvalid('message')) {
+            <small>Message is required.</small>
+          }
+        </label>
+
+        <button class="btn btn--primary" type="submit">
+          <i class="fa-solid fa-paper-plane"></i>
+          Send Message
+        </button>
+
+        @if (successMessage) {
+          <p class="contact-form__success">{{ successMessage }}</p>
+        }
+      </form>
+
+      <aside class="contact-card glass-panel">
+        <span class="contact-card__icon">
+          <i class="fa-solid fa-comments"></i>
+        </span>
+        <h3>Open to internships, freelance work, and product teams.</h3>
+        <p>
+          Send a note if you need a developer who can move comfortably between
+          clean Angular interfaces, API-driven features, and practical product
+          thinking.
+        </p>
+
+        <div class="contact-card__links">
+          @for (social of socials; track social.label) {
+            <a [href]="social.href" target="_blank" rel="noreferrer" [attr.aria-label]="social.label">
+              <i [class]="social.icon"></i>
+              <span>{{ social.label }}</span>
+            </a>
+          }
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>

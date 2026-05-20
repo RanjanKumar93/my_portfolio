@@ -1,0 +1,33 @@
+<section id="about" class="about section">
+  <div class="container about__grid">
+    <div>
+      <p class="section__eyebrow">
+        <i class="fa-solid fa-user-astronaut"></i>
+        About Me
+      </p>
+      <h2 class="section__title">I turn product ideas into interfaces people enjoy using.</h2>
+    </div>
+
+    <div class="about__content glass-panel">
+      <p>
+        I am a software developer focused on building modern, responsive web
+        applications with Angular, TypeScript, and robust backend integrations.
+        I enjoy translating real user needs into clean interfaces, scalable
+        components, and maintainable code that teams can confidently extend.
+      </p>
+      <p>
+        My work sits at the intersection of frontend engineering, backend
+        APIs, and thoughtful UI/UX. Whether I am shaping a dashboard, building
+        a portfolio, or connecting data-driven features, I care about clarity,
+        speed, accessibility, and the little interactions that make software
+        feel polished.
+      </p>
+
+      <div class="about__focus">
+        @for (area of focusAreas; track area) {
+          <span>{{ area }}</span>
+        }
+      </div>
+    </div>
+  </div>
+</section>

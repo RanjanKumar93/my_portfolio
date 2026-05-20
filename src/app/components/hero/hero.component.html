@@ -1,0 +1,84 @@
+<section id="home" class="hero section">
+  <div class="hero__ambient" aria-hidden="true"></div>
+
+  <div class="container hero__grid">
+    <div class="hero__content">
+      <p class="section__eyebrow">
+        <i class="fa-solid fa-location-dot"></i>
+        Angular Developer | Pune, India
+      </p>
+
+      <h1>Hi, I'm <span class="gradient-text">Rahul Kumar</span>.</h1>
+
+      <h2>Software Developer</h2>
+
+      <p class="hero__subtitle">
+        I build polished, resilient web applications with thoughtful interfaces,
+        clean architecture, and fast front-end experiences.
+      </p>
+
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#projects">
+          <i class="fa-solid fa-layer-group"></i>
+          View Projects
+        </a>
+
+        <a class="btn btn--secondary" href="#contact">
+          <i class="fa-solid fa-handshake-angle"></i>
+          Let's collaborate
+        </a>
+      </div>
+
+      <div class="hero__meta" aria-label="Featured skills">
+        @for (item of highlights; track item) {
+          <span>{{ item }}</span>
+        }
+      </div>
+    </div>
+
+    <div class="hero__visual glass-panel" aria-label="Developer status panel">
+      <div class="status-card">
+        <div>
+          <span class="status-card__label">Current Focus</span>
+          <strong>Building modern Angular apps</strong>
+        </div>
+
+        <span
+          class="status-card__pulse"
+          aria-hidden="true"
+        ></span>
+      </div>
+
+      <div class="code-card">
+        <div class="code-card__bar">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <pre><code>const developer = &#123;
+  role: 'Frontend Engineer',
+  stack: ['Angular', 'Spring Boot', 'MySQL'],
+  loves: 'clean UI + scalable code'
+&#125;;</code></pre>
+      </div>
+
+      <div class="hero__stats">
+        <div>
+          <strong>12+</strong>
+          <span>Projects</span>
+        </div>
+
+        <div>
+          <strong>3</strong>
+          <span>Core stacks</span>
+        </div>
+
+        <div>
+          <strong>100%</strong>
+          <span>Curious</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

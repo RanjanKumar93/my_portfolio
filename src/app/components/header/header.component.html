@@ -1,0 +1,35 @@
+<header class="site-header">
+  <div class="container nav-shell">
+    <a class="brand" href="#home" aria-label="Go to home" (click)="closeMenu()">
+      <span class="brand__mark">RK</span>
+      <span class="brand__name">Rahul Kumar</span>
+    </a>
+
+    <button
+      class="nav-toggle"
+      type="button"
+      aria-label="Toggle navigation menu"
+      [attr.aria-expanded]="menuOpen"
+      [class.is-open]="menuOpen"
+      (click)="toggleMenu()"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="nav-links" [class.is-open]="menuOpen" aria-label="Primary navigation">
+      @for (link of navLinks; track link.href) {
+        <a [href]="link.href" (click)="closeMenu()">{{ link.label }}</a>
+      }
+    </nav>
+  </div>
+
+  <button
+    class="nav-backdrop"
+    type="button"
+    aria-label="Close navigation menu"
+    [class.is-open]="menuOpen"
+    (click)="closeMenu()"
+  ></button>
+</header>

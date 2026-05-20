@@ -1,0 +1,29 @@
+<section id="experience" class="experience section">
+  <div class="container experience__grid">
+    <div>
+      <p class="section__eyebrow">
+        <i class="fa-solid fa-timeline"></i>
+        Experience & Education
+      </p>
+      <h2 class="section__title">A timeline of learning, building, and sharpening the craft.</h2>
+      <p class="section__lead">
+        Each step adds more depth to how I approach frontend systems, backend
+        integration, and user-centered product work.
+      </p>
+    </div>
+
+    <div class="timeline">
+      @for (item of timeline; track item.title) {
+        <article class="timeline__item">
+          <span class="timeline__dot" aria-hidden="true"></span>
+          <div class="timeline__card glass-panel">
+            <span class="timeline__duration">{{ item.duration }}</span>
+            <h3>{{ item.title }}</h3>
+            <strong>{{ item.subtitle }}</strong>
+            <p>{{ item.description }}</p>
+          </div>
+        </article>
+      }
+    </div>
+  </div>
+</section>

@@ -1,0 +1,21 @@
+<section id="skills" class="skills section">
+  <div class="container">
+    <p class="section__eyebrow">
+      <i class="fa-solid fa-bolt"></i>
+      Tech Stack
+    </p>
+    <h2 class="section__title">Tools I use to design, build, and ship reliable products.</h2>
+
+    <div class="skills__grid">
+      @for (skill of skills; track skill.name) {
+        <article class="skill-card glass-panel">
+          <div class="skill-card__icon">
+            <i [class]="skill.icon"></i>
+          </div>
+          <h3>{{ skill.name }}</h3>
+          <p>{{ skill.level }}</p>
+        </article>
+      }
+    </div>
+  </div>
+</section>
