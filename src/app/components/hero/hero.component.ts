@@ -7,5 +7,5 @@ import { Component } from '@angular/core';
   styleUrl: './hero.component.scss',
 })
 export class HeroComponent {
-  protected readonly highlights = ['Angular', 'TypeScript', 'UI Systems'];
+  protected readonly highlights = ['Android', 'Java', 'Angular', 'Spring'];
 }
